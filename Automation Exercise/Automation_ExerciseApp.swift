@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import SwiftData
 
 @main
 struct Automation_ExerciseApp: App {
@@ -13,5 +14,6 @@ struct Automation_ExerciseApp: App {
         WindowGroup {
             ContentView()
         }
+        .modelContainer(for: Transaction.self)
     }
 }
