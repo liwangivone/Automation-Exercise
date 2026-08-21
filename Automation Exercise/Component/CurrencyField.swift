@@ -2,10 +2,6 @@
 //  CurrencyField.swift
 //  Automation Exercise
 //
-//  Input nominal Rupiah besar dengan pemisah ribuan otomatis saat mengetik.
-//  Pakai TextField(value:format:) bawaan SwiftUI (bukan manipulasi String
-//  manual) supaya formatting & posisi kursor ditangani sistem — lebih tahan
-//  terhadap ketikan cepat.
 //
 
 import SwiftUI
@@ -62,3 +58,4 @@ struct CurrencyField: View {
     CurrencyField(amount: $amount)
         .padding()
 }
+

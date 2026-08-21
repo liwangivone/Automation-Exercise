@@ -2,8 +2,6 @@
 //  BudgetEditorContent.swift
 //  Automation Exercise
 //
-//  Blok input budget yang dipakai bersama oleh onboarding & sheet edit:
-//  kartu nominal besar, preset cepat, dan tombol konfirmasi.
 //
 
 import SwiftUI

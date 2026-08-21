@@ -6,16 +6,16 @@
 import Foundation
 
 extension Int {
-    /// "25.000" — angka dengan pemisah ribuan, tanpa prefix mata uang.
-    var grouped: String {
-        let formatter = NumberFormatter()
-        formatter.groupingSeparator = "."
-        formatter.numberStyle = .decimal
-        return formatter.string(from: NSNumber(value: self)) ?? "\(self)"
+    /// "Rp25.000" — format mata uang Rupiah lewat FormatStyle bawaan Foundation.
+    /// Locale di-pin ke id_ID supaya pemisah ribuan & posisi simbol konsisten
+    /// terlepas dari locale sistem device, bukan dibangun manual dari string.
+    var rupiah: String {
+        formatted(
+            .currency(code: "IDR")
+                .locale(Locale(identifier: "id_ID"))
+                .precision(.fractionLength(0))
+        )
     }
-
-    /// "Rp 25.000"
-    var rupiah: String { "Rp " + grouped }
 
     /// "500rb", "1jt" — label ringkas untuk preset chip.
     var shortRupiah: String {

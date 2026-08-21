@@ -2,7 +2,6 @@
 //  ChatView.swift
 //  Automation Exercise
 //
-//  Halaman home: percakapan dengan asisten keuangan.
 //
 
 import SwiftUI
@@ -10,7 +9,6 @@ import SwiftData
 
 struct ChatView: View {
     @State private var viewModel = ChatViewModel()
-    @Environment(\.modelContext) private var modelContext
     @Environment(BudgetStore.self) private var budgetStore
     @FocusState private var inputFocused: Bool
     @State private var isEditingBudget = false
@@ -33,9 +31,6 @@ struct ChatView: View {
                 conversation
                 inputBar
             }
-        }
-        .onAppear {
-            viewModel.attach(store: TransactionStore(context: modelContext))
         }
         .sheet(isPresented: $isEditingBudget) {
             BudgetEditSheet()

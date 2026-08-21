@@ -2,9 +2,6 @@
 //  TransactionStore.swift
 //  Automation Exercise
 //
-//  Titik akses tunggal ke data transaksi lewat SwiftData. ChatViewModel
-//  memanggil ini untuk mencatat & membaca transaksi; nanti di Cycle 3
-//  fungsi-fungsi query di sini yang akan dipanggil dari dalam `Tool`.
 //
 
 import Foundation

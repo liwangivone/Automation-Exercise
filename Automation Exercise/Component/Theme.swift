@@ -2,14 +2,11 @@
 //  Theme.swift
 //  Automation Exercise
 //
-//  Palet flat hitam–sage (tanpa gradient). Semua warna permukaan/teks
-//  adaptif terhadap light & dark mode.
 //
 
 import SwiftUI
 
 enum Theme {
-    // MARK: - Aksen (flat, satu warna sage — tidak ada gradient)
 
     static let sage = Color(red: 0.61, green: 0.69, blue: 0.53)
 
